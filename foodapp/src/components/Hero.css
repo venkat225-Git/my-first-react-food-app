@@ -1,0 +1,15 @@
+
+.foods{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+.cateimage{
+    width: 110x;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+
+}

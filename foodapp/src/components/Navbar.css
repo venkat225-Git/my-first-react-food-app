@@ -1,0 +1,23 @@
+.navbar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 100px;
+}
+
+
+.list{
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+}
+
+
+
+.img{
+    width: 70px;
+    height: 70px;
+    margin: 10px;
+    border-radius: 16px;
+}
